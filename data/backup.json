@@ -1,5 +1,5 @@
 {
-  "_savedAt": "2026-11-16T08:32:25.796Z",
+  "_savedAt": "2026-12-08T03:04:34.580Z",
   "announcements": {
     "marquee": "歡迎光臨親家市政廣場，敬請共同維護環境整潔。",
     "list": [
@@ -120,6 +120,20 @@
   "announcements_v": {
     "marquee": "歡迎光臨親家市政廣場！",
     "list": [
+      {
+        "id": 1796699072570,
+        "title": "",
+        "type": "general",
+        "duration": 7,
+        "content": "",
+        "imageUrl": "https://tpower1060601-sudo.github.io/community-bulletin-board/data/images/1796699065912_exec-ffbf3269-577a-4873-8b1a-7a9c6f590b43.png",
+        "alwaysValid": true,
+        "startDate": "",
+        "startTime": "",
+        "endDate": "",
+        "endTime": "",
+        "date": "2026-12-08"
+      },
       {
         "id": 1792048529907,
         "title": "",
